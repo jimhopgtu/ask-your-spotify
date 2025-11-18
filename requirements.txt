@@ -1,0 +1,9 @@
+streamlit
+fastapi
+uvicorn
+duckdb
+pandas
+plotly
+httpx
+pydantic
+requests
